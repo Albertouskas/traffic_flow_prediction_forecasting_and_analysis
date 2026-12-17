@@ -17,7 +17,7 @@ Link to used dataset: https://www.kaggle.com/datasets/rauffauzanrambe/smart-city
 - Global and local feature importance visualization
 
 ## Project Structure
-
+```
 ├── data/ # Raw and processed datasets
 ├── notebooks/ # Exploratory analysis and experiments
 ├── src/
@@ -29,6 +29,7 @@ Link to used dataset: https://www.kaggle.com/datasets/rauffauzanrambe/smart-city
 ├── models/ # Trained models
 ├── reports/ # Results and visualizations
 └── README.md
+```
 
 ## Methodology
 
